@@ -1,0 +1,23 @@
+{
+  "_comment": "Copy to config.json (which is gitignored) and edit. .env still takes precedence on boot; this file is what the Settings UI writes back to at runtime. Leave apiKey empty here and set it via .env or the UI.",
+
+  "agnes": {
+    "baseUrl": "https://apihub.agnes-ai.com",
+    "apiKey": "",
+    "timeoutMs": 120000
+  },
+
+  "defaults": {
+    "chatModel": "agnes-2.0-flash",
+    "imageModel": "agnes-image-2.1-flash",
+    "videoModel": "agnes-video-v2.0",
+    "imageSize": "1024x1024",
+    "imageCount": 1,
+    "videoDuration": 5
+  },
+
+  "server": {
+    "port": 3335,
+    "dataDir": "./data"
+  }
+}

@@ -1,0 +1,35 @@
+# ─── Secrets & runtime config ────────────────────────────────
+# Anything that may contain an API key, runtime port, or per-user
+# state must NOT be committed.
+.env
+.env.*
+!.env.example
+config.json
+
+# ─── Local data (DB + downloaded media) ─────────────────────
+data/
+*.db
+*.db-shm
+*.db-wal
+
+# ─── Dependencies & build output ─────────────────────────────
+node_modules/
+dist/
+
+# ─── Logs & OS junk ─────────────────────────────────────────
+*.log
+npm-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# ─── Editor & tooling ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*~
+
+# ─── Claude / agent scratch space ───────────────────────────
+# settings.local.json can include the user's real API key inside
+# command-history strings; never commit it.
+.claude/

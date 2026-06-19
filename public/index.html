@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="system">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-i18n="app.title">Agnes Studio</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E✨%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
+</head>
+<body>
+  <div id="app">
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <span class="brand-icon">✨</span>
+          <span class="brand-name" data-i18n="app.title">Agnes Studio</span>
+        </div>
+        <button class="icon-btn" id="sidebar-toggle" data-i18n-title="topbar.menu" title="Toggle sidebar">≡</button>
+      </div>
+      <nav class="sidebar-nav">
+        <a href="#/chat" class="nav-link" data-route="chat" data-i18n-title="nav.chat" title="Chat">
+          <span class="nav-icon">💬</span><span class="nav-label" data-i18n="nav.chat">Chat</span>
+        </a>
+        <a href="#/images" class="nav-link" data-route="images" data-i18n-title="nav.images" title="Images">
+          <span class="nav-icon">🎨</span><span class="nav-label" data-i18n="nav.images">Images</span>
+        </a>
+        <a href="#/videos" class="nav-link" data-route="videos" data-i18n-title="nav.videos" title="Videos">
+          <span class="nav-icon">🎬</span><span class="nav-label" data-i18n="nav.videos">Videos</span>
+        </a>
+        <a href="#/library" class="nav-link" data-route="library" data-i18n-title="nav.library" title="Library">
+          <span class="nav-icon">📚</span><span class="nav-label" data-i18n="nav.library">Library</span>
+        </a>
+        <a href="#/settings" class="nav-link" data-route="settings" data-i18n-title="nav.settings" title="Settings">
+          <span class="nav-icon">⚙️</span><span class="nav-label" data-i18n="nav.settings">Settings</span>
+        </a>
+      </nav>
+      <div class="sidebar-footer">
+        <div class="conn-status" id="conn-status">
+          <span class="status-dot" id="status-dot"></span>
+          <span class="status-text" id="status-text" data-i18n="status.checking">Checking…</span>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="icon-btn" id="mobile-sidebar-toggle" data-i18n-title="topbar.menu" title="Menu">≡</button>
+          <h1 class="page-title" id="page-title">Chat</h1>
+        </div>
+        <div class="topbar-right">
+          <div class="model-picker">
+            <label for="model-select" data-i18n="topbar.model">Model</label>
+            <select id="model-select"></select>
+          </div>
+          <div class="lang-picker">
+            <label for="lang-select" data-i18n="topbar.lang">Language</label>
+            <select id="lang-select">
+              <option value="en">English</option>
+              <option value="zh">中文</option>
+            </select>
+          </div>
+          <button class="icon-btn" id="theme-toggle" data-i18n-title="topbar.theme" title="Toggle theme">🌓</button>
+        </div>
+      </header>
+
+      <section class="view" id="view"></section>
+    </main>
+
+    <div class="toast-container" id="toast-container"></div>
+    <div class="lightbox" id="lightbox" hidden>
+      <button class="lightbox-close" id="lightbox-close" data-i18n-title="common.close" title="Close">×</button>
+      <div class="lightbox-content" id="lightbox-content"></div>
+    </div>
+  </div>
+
+  <script type="module" src="./app.js?v=4"></script>
+</body>
+</html>
